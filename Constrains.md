@@ -1,4 +1,3 @@
-# Constraints
 
 * **CONS1 - Only a lecturer can create a course.**
 
