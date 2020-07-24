@@ -1,1 +1,1 @@
-![](https://github.com/Skhendle/Tutor-Tracking-Application/blob/master/Tutor%20Tracker%20ERD.MHT)
+![](https://github.com/Skhendle/Tutor-Tracking-Application/blob/master/Tutor%20Tracker%20ERD.jpg)
