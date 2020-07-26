@@ -9,7 +9,7 @@
 ### 3. Application and Approval.
 ![](https://github.com/Skhendle/Tutor-Tracking-Application/blob/master/applicationAndApproval.png)
 
-### 4. QR-Code generation and Scanning.
+### 4. Code generation and Capturing.
 ![](https://github.com/Skhendle/Tutor-Tracking-Application/blob/master/qR-generationAndScanning.png)
 
 ### 5. History and Payment.
