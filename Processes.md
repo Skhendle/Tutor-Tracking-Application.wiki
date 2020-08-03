@@ -1,7 +1,7 @@
 ## Process that are part of the application are listed below.
 
 ### 1. Login in and Registration.
-![](https://github.com/Skhendle/Tutor-Tracking-Application/blob/master/loginAndRegistration.png)
+![](https://github.com/Skhendle/Tutor-Tracking-Application/blob/master/Documentation/loginAndRegistration.png)
 
 ### 2. Course Creation.
 ![](https://github.com/Skhendle/Tutor-Tracking-Application/blob/master/courseCreation.png)
