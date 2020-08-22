@@ -1,19 +1,22 @@
 ### The Problem Statement
 
-One of the many challenges faced by learning institutions is keeping track of their tutors' presence for classes. As a software development team we have realised that a tutoring management system is needed to centralise the process of _**acquiring**_, _**tracking**_ and _**paying**_ tutors.
+One of the many challenges faced by learning institutions is the monitoring of tutors. That is having to keep track of tutors' attendance during classes, having to pay them and/or acquire them. Thus, as a software development team we have realised that a tutoring management system is needed to centralise the process of _**acquiring**_, _**tracking**_ and _**paying**_ tutors.
 
 ### Proposed solution
 
-In order for institutions to track, pay and mark their tutors presence during classes,   Institutions need websites where tutors can generate a unique codes during tutoring sessions and lecturers can scan those codes to mark their presence. Tutors should be able to view their attendance history. The system should be able to calculate the tutors pay for the current payment cycle. Only a lecturer should be able to create courses, and select tutors that are suitable to tutor a specific course. If a student wants to tutor a course they must be able to apply using the website. 
+# The acquiring of tutors
 
-* **CONS1 - Only a lecturer can create a course.**
+Since institutions need to be able to acquire tutors. Our proposed application would have a registration feature where candidates have to apply to tutor. Once candidates have registered and are now in the system, they would have an opportunity to apply to tutor a certain course/subject. At the same time, it is a given that lecturers will have to have accounts in the application as well so they can see tutors present for their classes. Given tutors qualify and are accepted, candidates will have the following privileges,
 
-* **CONS2 - Only a lecturer can scan a QR-code.**
+1. They should be able to view and edit their profiles.
+2. They should be able to see the courses they are enrolled in.
+2. They should be able to see other courses that need tutoring as well.
 
-* **CONS3 - Only a lecturer of that course can assign a tutor to that course.**
+# The tracking of tutors
 
-* **CONS4 - A lecturer is limited to a course they have created.**
+The tracking of tutors would allow tutors to produce some code (QR code precisely) which would be scanned by the lecturer as an attendance to class by the tutor. Also, if lecturers need to create other course to be tutored, they will be presented with that privilege and to select suitable tutors for that course.
 
-* **CONS5 - Only a tutor in a particular course can generate a QR-code for that particular course.**
+# The remuneration of tutors.
 
-* **CONS6 - Only a tutors who applied for that specific course can be accepted to tutor the course.**
+* In terms of remuneration, tutors should should be able to view their attendance history. The system should be able to calculate the tutors pay for the current payment cycle. 
+
