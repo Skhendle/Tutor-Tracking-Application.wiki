@@ -1,8 +1,8 @@
-# The Problem Statement
+# **The Problem Statement**
 
 One of the many challenges faced by learning institutions is the monitoring of tutors. That is having to keep track of tutors' attendance during classes, having to pay them and/or acquire them. Thus, as a software development team we have realised that a tutoring management system is needed to centralise the process of _**acquiring**_, _**tracking**_ and _**paying**_ tutors.
 
-# Proposed solution
+#** Proposed solution**
 
 ### The acquiring of tutors
 
